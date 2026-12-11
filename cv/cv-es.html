@@ -7,6 +7,7 @@
 .sheet{max-width:210mm;margin:0 auto;padding:0}
 @media screen{.sheet{margin:24px auto;padding:14mm;box-shadow:0 10px 40px #141a331f;border-radius:6px}}
 @media print{.bar{display:none}}
+
 header{display:grid;grid-template-columns:30mm 1fr auto;gap:7mm;align-items:center;padding-bottom:5mm;border-bottom:2px solid #141a33}
 header img.ph{width:30mm;height:30mm;border-radius:8mm;object-fit:cover;object-position:50% 80%}
 h1{font:600 24pt/1.05 "Inter Display",Inter,sans-serif;margin:0;letter-spacing:-.02em}
@@ -25,8 +26,28 @@ ul{margin:0;padding-left:4mm}li{margin:0 0 .8mm}
 aside .chip{display:block;padding:1.6mm 3mm;margin:0 0 1.6mm;border-radius:2mm;background:#eef0fb;color:#262c55;font-size:9pt}
 aside .box{margin-top:6mm;padding:4mm;border-radius:3mm;background:#141a33;color:#e9ebf8;font-size:9pt}
 aside .box b{display:block;color:#a9b6ff;margin-bottom:1mm}
+@media screen and (max-width:760px){
+ body{font-size:15px;line-height:1.55;background:#f4f3f9}
+ .bar{flex-wrap:wrap;gap:8px;padding:12px;position:sticky;top:0;z-index:2}
+ .bar a,.bar button{flex:1 1 auto;text-align:center;padding:11px 14px;min-height:44px}
+ .bar .p{flex-basis:100%;order:-1}
+ .sheet{margin:12px;padding:20px 18px;border-radius:14px}
+ header{grid-template-columns:72px 1fr;gap:14px;padding-bottom:16px}
+ header img.ph{width:72px;height:72px;border-radius:18px}
+ h1{font-size:26px}.tt{font-size:15px;margin:4px 0 2px}.lo{font-size:13px}
+ .ct{grid-column:1/-1;text-align:left;font-size:14px;line-height:1.8;overflow-wrap:anywhere}
+ header img.lg{display:none}
+ .grid{grid-template-columns:1fr;gap:20px;margin-top:18px}
+ h2{font-size:15px;margin-bottom:10px;padding-bottom:6px}
+ p{margin-bottom:16px}
+ .jh{flex-wrap:wrap;gap:2px 10px}.jh b{font-size:16px}.jh span{font-size:13px}
+ .jr{font-size:14px;margin:2px 0 6px}
+ ul{padding-left:18px}li{margin-bottom:6px}.job{margin-bottom:16px}
+ aside .chip{display:inline-block;margin:0 6px 8px 0;padding:6px 12px;font-size:13px;border-radius:99px}
+ aside .box{margin-top:14px;padding:16px;border-radius:12px;font-size:14px}
+}
 </style></head><body>
-<div class="bar"><a href="../index.html">← Volver al portafolio</a><button type="button" class="p" onclick="try{window.print()}catch(e){}">Imprimir o guardar como PDF</button><a href="cv-es.pdf" download="CV-Jenry-Mazariegos-ES.pdf">Descargar PDF</a><a href="cv-en.html">EN</a></div>
+<div class="bar"><a href="../index.html">← Volver al portafolio</a><button type="button" class="p" onclick="try{window.print()}catch(e){}">Imprimir o guardar como PDF</button><a href="cv-es.pdf" download="CV-Jenry-Mazariegos-ES.pdf">Descargar PDF</a><a href="cv-en.html">English</a></div>
 <main class="sheet"><header><img class="ph" src="perfil.webp" alt=""><div><h1>Jenry Mazariegos</h1><div class="tt">Desarrollador full‑stack · Sistemas logísticos</div><div class="lo">Guatemala · Trabajo remoto desde 2021</div></div>
 <div class="ct"><img class="lg" src="logo.svg" alt="">jenrymazariegos@gmail.com<br>+502 5839 9094<br>github.com/Jenry-MA</div></header>
 <div class="grid"><section><h2>Perfil</h2><p>Desarrollador full‑stack que diseña y construye sistemas para operaciones reales: trazabilidad de bodega y puerto, control de combustible, revisión documental aduanera y plataformas de recursos humanos. Trabajo dentro de la operación logística, así que conozco el problema antes de escribir código, y entrego por fases con acompañamiento posterior.</p><h2>Experiencia</h2><div class="job"><div class="jh"><b>Logistik S.A.</b><span>2026 — Actual</span></div><div class="jr">Logistics Systems Developer</div><ul><li>CoreShip: trazabilidad de bigbags de la planta al barco, pre‑plan, llenado y packing lists por contenedor, y revisión de DUCA con IA.</li><li>LiquidScale: terminal de diésel con control diario por mediciones, corrección a 60°F (ASTM), cuenta corriente por DUCA, despachos y marchamos.</li><li>Veridex: revisión de DUCAs contra plantillas con puntaje y mapa de coherencia.</li><li>Expedientes de transporte: pilotos, cabezales y TC por operación de barco, con alertas de vencimiento y PDF.</li></ul></div><div class="job"><div class="jh"><b>Simple Sourcing</b><span>2023 — 2026</span></div><div class="jr">Development Team</div><ul><li>Onyxss: plataforma de RRHH con control de tiempo (Chronos), reclutamiento con kanban y portal público, calendario con Zoom, Google y Outlook, Drive con permisos y reportes en PDF.</li></ul></div><div class="job"><div class="jh"><b>Freelance</b><span>2022 — 2023</span></div><div class="jr">Desarrollador full‑stack</div><ul><li>Sistema de gestión para la operación de un hotel con restaurante.</li></ul></div><div class="job"><div class="jh"><b>Rutt.io</b><span>2021 — 2022</span></div><div class="jr">Desarrollador full‑stack</div><ul><li>Plataformas web y móviles de empleo y contratación de fletes.</li></ul></div><div class="job"><div class="jh"><b>Freelance · Logistik S.A.</b><span>2021 — 2022</span></div><div class="jr">Desarrollador full‑stack</div><ul><li>Mi primer sistema: control de bodega con recepción por envío y composición química por colada, existencia, embarques, plan de carga y reportes en PDF.</li></ul></div></section>
