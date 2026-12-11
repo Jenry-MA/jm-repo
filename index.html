@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Portafolio · Desarrollador full-stack</title>
-<meta name="claude:search" content="Incluye collages de capturas reales de los sistemas CoreShip, LiquidScale, Veridex, Expedientes, Onyxss y su primer control de bodega con visor ampliable. Portafolio personal bilingüe (español e inglés) de un desarrollador full-stack de Guatemala especializado en sistemas logísticos, de bodega y puerto. Portada en bento grid con foto, cifras, reloj en vivo y especialidades, y un showcase oscuro con los sistemas en marcos de laptop y celular que giran al hacer scroll. Fondo azul medianoche con auroras y ondas en movimiento cuyos colores cambian con el scroll, barra de progreso y scroll personalizado y bordes que brillan. Similar a sitios de producto estilo Linear, Vercel o Apple.">
+<meta name="claude:search" content="Incluye collages de capturas reales de los sistemas CoreShip, LiquidScale, Veridex, Expedientes, Onyxss y su primer control de bodega con visor ampliable. Portafolio personal bilingüe con modo claro y oscuro y CV descargable en PDF (español e inglés) de un desarrollador full-stack de Guatemala especializado en sistemas logísticos, de bodega y puerto. Portada en bento grid con foto, cifras, reloj en vivo y especialidades, y un showcase oscuro con los sistemas en marcos de laptop y celular que giran al hacer scroll. Fondo azul medianoche con auroras y ondas en movimiento cuyos colores cambian con el scroll, barra de progreso y scroll personalizado y bordes que brillan. Similar a sitios de producto estilo Linear, Vercel o Apple.">
 <link rel="icon" href="img/logo.svg" type="image/svg+xml">
 <link rel="icon" href="img/favicon-32.png" sizes="32x32" type="image/png">
 <link rel="apple-touch-icon" href="img/apple-touch-icon.png">
@@ -16,7 +16,9 @@
    PICTURE: mosaico bento con retrato y reloj vivo; laptops y celulares en perspectiva que giran con el scroll.
    COLOUR/TYPE: azul medianoche fijo en ambos temas; lavanda, cielo y rosa como luz; Manrope + Cormorant itálica para acentos.
    LAYOUT: bento portada, showcase alterno, bento de servicios, trayectoria compacta, tarjeta de contacto que brilla. */
-:root{color-scheme:dark;--bg:#0a0d1c;--sf:#11152bd9;--sf2:#161b36;--line:#252c4d;--ink:#eef0fb;--mut:#9aa1c2;--acc:#a9b6ff;--sky:#9cc4e8;--rose:#e8b8cc;--ok:#8fdcae}
+:root{color-scheme:dark;--bg:#0a0d1c;--sf:#11152bd9;--sf2:#161b36;--line:#252c4d;--ink:#eef0fb;--mut:#9aa1c2;--acc:#a9b6ff;--sky:#9cc4e8;--rose:#e8b8cc;--ok:#8fdcae;--nav:#0a0d1cb3;--chip:#ffffff0a;--dot:#ffffff33;--on:#141a33;--soft:#d6dbf2;--fxo:.55}
+:root[data-mode=light]{color-scheme:light;--bg:#f4f3f9;--sf:#ffffffcc;--sf2:#ffffff;--line:#dcdeea;--ink:#141a33;--mut:#5d6278;--acc:#4a56b8;--sky:#3f86c4;--nav:#f4f3f9cc;--chip:#141a330a;--dot:#141a3326;--on:#f4f3f9;--soft:#3d4363;--fxo:.32}
+:root{transition:background-color .4s}body{transition:background-color .4s,color .4s}
 *{box-sizing:border-box;min-width:0}
 body{margin:0;background:var(--bg);color:var(--ink);font:400 16px/1.65 Manrope,system-ui,sans-serif;overflow-x:clip;-webkit-font-smoothing:antialiased}
 h1,h2,h3{font-weight:600;line-height:1.08;margin:0;text-wrap:balance;letter-spacing:-.02em}
@@ -29,27 +31,28 @@ a{color:inherit}
 html{scroll-padding-top:72px;scroll-behavior:smooth}
 @media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
 </style>
+<script>try{var m=localStorage.getItem("mode")||document.documentElement.dataset.theme||(matchMedia("(prefers-color-scheme: light)").matches?"light":"dark");document.documentElement.dataset.mode=m}catch(e){}</script>
 </head>
 <body>
 
 <style>
 .fx{position:fixed;inset:0;z-index:-2;pointer-events:none;overflow:hidden}
-.fx .aura{position:absolute;inset:-25%;filter:blur(80px);opacity:.55}
+.fx .aura{position:absolute;inset:-25%;filter:blur(80px);opacity:var(--fxo);transition:opacity .6s}
 .fx i{position:absolute;width:var(--s,48vmax);aspect-ratio:1;border-radius:50%;background:var(--c);left:var(--x);top:var(--y);animation:d1 var(--d,14s) ease-in-out infinite alternate;will-change:transform}
 .fx i:nth-child(2){animation-name:d2}.fx i:nth-child(3){animation-name:d3}
 @keyframes d1{33%{transform:translate(16vw,-12vh) scale(1.25)}66%{transform:translate(-8vw,10vh) scale(.9)}100%{transform:translate(10vw,14vh) scale(1.15)}}
 @keyframes d2{40%{transform:translate(-14vw,12vh) scale(.85)}100%{transform:translate(18vw,-8vh) scale(1.3)}}
 @keyframes d3{50%{transform:translate(12vw,10vh) scale(1.3)}100%{transform:translate(-16vw,-12vh) scale(.95)}}
-html{scrollbar-width:thin;scrollbar-color:#a9b6ff66 #0a0d1c}
-::-webkit-scrollbar{width:10px}::-webkit-scrollbar-track{background:#0a0d1c}
-::-webkit-scrollbar-thumb{background:linear-gradient(#a9b6ff,#e8b8cc);border-radius:99px;border:2px solid #0a0d1c}
+html{scrollbar-width:thin;scrollbar-color:#a9b6ff99 var(--bg)}
+::-webkit-scrollbar{width:10px}::-webkit-scrollbar-track{background:var(--bg)}
+::-webkit-scrollbar-thumb{background:linear-gradient(#a9b6ff,#e8b8cc);border-radius:99px;border:2px solid var(--bg)}
 ::-webkit-scrollbar-thumb:hover{background:linear-gradient(#c3ccff,#f2c9d9)}
 .prog{position:fixed;top:0;left:0;right:0;height:3px;z-index:30;pointer-events:none}
 .prog i{display:block;height:100%;transform-origin:0 50%;transform:scaleX(0);background:linear-gradient(90deg,#a9b6ff,#9cc4e8,#e8b8cc);box-shadow:0 0 12px #a9b6ff99}
 .dots{position:fixed;right:18px;top:50%;transform:translateY(-50%);z-index:20;display:grid;gap:14px}
-.dots a{display:block;width:10px;height:10px;border-radius:99px;background:#ffffff33;transition:height .35s,background .35s;position:relative}
+.dots a{display:block;width:10px;height:10px;border-radius:99px;background:var(--dot);transition:height .35s,background .35s;position:relative}
 .dots a.on{height:28px;background:linear-gradient(#a9b6ff,#e8b8cc)}
-.dots a span{position:absolute;right:20px;top:50%;transform:translateY(-50%);font-size:13px;color:var(--ink);white-space:nowrap;opacity:0;transition:opacity .25s;background:#11152bd9;padding:3px 10px;border-radius:99px}
+.dots a span{position:absolute;right:20px;top:50%;transform:translateY(-50%);font-size:13px;color:var(--ink);white-space:nowrap;opacity:0;transition:opacity .25s;background:var(--sf2);border:1px solid var(--line);padding:3px 10px;border-radius:99px}
 .dots a:hover span,.dots a:focus-visible span{opacity:1}
 .dots a:focus-visible{outline:2px solid var(--acc);outline-offset:3px}
 @media(max-width:900px){.dots{display:none}}
@@ -66,22 +69,24 @@ html{scrollbar-width:thin;scrollbar-color:#a9b6ff66 #0a0d1c}
 <nav class="dots" aria-label="Secciones"><a href="#inicio" class="on"><span data-t="d1">Inicio</span></a><a href="#proyectos"><span data-t="n1">Proyectos</span></a><a href="#servicios"><span data-t="n2">Servicios</span></a><a href="#trayectoria"><span data-t="n3">Trayectoria</span></a><a href="#contacto"><span data-t="n4">Contacto</span></a></nav>
 
 <style>
-.nav{position:sticky;top:0;z-index:9;background:#0a0d1cb3;backdrop-filter:blur(16px);border-bottom:1px solid #ffffff10;padding:0 max(5vw,16px)}
+.nav{position:sticky;top:0;z-index:9;background:var(--nav);backdrop-filter:blur(16px);border-bottom:1px solid var(--line);padding:0 max(5vw,16px)}
 .nav .wrap{display:flex;align-items:center;gap:12px;min-height:64px}
 .mono{display:block;width:36px;height:36px;flex:none}
 .brand{display:flex;align-items:center;gap:12px;text-decoration:none;margin-inline-end:auto;font-weight:600;white-space:nowrap}
 .nav nav{display:flex}
 .nav nav a{text-decoration:none;font-size:14px;padding:10px 12px;color:var(--mut)}
 .nav nav a:hover,.nav nav a:focus-visible{color:var(--ink);outline:none}
+.tm{display:grid;place-items:center;width:40px;height:40px;border-radius:99px;border:1px solid var(--line);background:none;color:var(--ink);cursor:pointer}.tm:focus-visible{outline:2px solid var(--acc);outline-offset:2px}.tm .moon{display:none}:root[data-mode=light] .tm .sun{display:none}:root[data-mode=light] .tm .moon{display:block}
 .lang{display:flex;border:1px solid var(--line);border-radius:99px;padding:3px}
 .lang button{font:inherit;font-size:13px;font-weight:700;border:0;background:none;color:var(--mut);min-width:44px;min-height:36px;border-radius:99px;cursor:pointer}
-.lang button[aria-pressed=true]{background:var(--ink);color:#141a33}
+.lang button[aria-pressed=true]{background:var(--ink);color:var(--on)}
 .lang button:focus-visible{outline:2px solid var(--acc);outline-offset:2px}
 @media(max-width:820px){.nav nav{display:none}}
 </style>
 <header class="nav"><div class="wrap">
   <a class="brand" href="#inicio"><img class="mono" src="img/logo.svg" alt="" width="36" height="36">Jenry Mazariegos</a>
   <nav><a href="#proyectos" data-t="n1">Proyectos</a><a href="#servicios" data-t="n2">Servicios</a><a href="#trayectoria" data-t="n3">Trayectoria</a><a href="#contacto" data-t="n4">Contacto</a></nav>
+  <button type="button" class="tm" id="tm" aria-label="Cambiar tema"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><g class="sun"><circle cx="12" cy="12" r="4.2"/><path d="M12 2.5v2M12 19.5v2M2.5 12h2M19.5 12h2M5.3 5.3l1.4 1.4M17.3 17.3l1.4 1.4M5.3 18.7l1.4-1.4M17.3 6.7l1.4-1.4"/></g><path class="moon" d="M20 14.5A8 8 0 0 1 9.5 4 8 8 0 1 0 20 14.5z"/></svg></button>
   <div class="lang" role="group" aria-label="Idioma / Language"><button type="button" data-l="es" aria-pressed="true">ES</button><button type="button" data-l="en" aria-pressed="false">EN</button></div>
 </div></header>
 
@@ -100,14 +105,14 @@ html{scrollbar-width:thin;scrollbar-color:#a9b6ff66 #0a0d1c}
 .photo svg{position:absolute;inset:0;width:100%;height:100%}
 .photo span{position:absolute;inset-inline:0;top:40%;text-align:center;font-size:13px;color:#c9cee6}
 .id .txt{padding-block:28px}
-.av{display:inline-flex;align-items:center;gap:8px;font-size:13px;color:#d6dbf2;border:1px solid var(--line);border-radius:99px;padding:5px 12px;margin-bottom:18px}
+.av{display:inline-flex;align-items:center;gap:8px;font-size:13px;color:var(--soft);border:1px solid var(--line);border-radius:99px;padding:5px 12px;margin-bottom:18px}
 .av i{width:7px;height:7px;border-radius:50%;background:var(--ok);box-shadow:0 0 0 4px #8fdcae2e;animation:pulse 2.4s infinite}
 @keyframes pulse{50%{box-shadow:0 0 0 8px #8fdcae00}}
-.id h1{font-size:clamp(44px,5.4vw,72px)}
-.id .role{color:#cdd2ec;margin:14px 0 22px;font-size:17px}
+.id h1{font-size:clamp(40px,4.3vw,62px);overflow-wrap:anywhere}
+.id .role{color:var(--soft);margin:14px 0 22px;font-size:17px}
 .cta{display:flex;gap:10px;flex-wrap:wrap}
 .btn{display:inline-flex;align-items:center;min-height:48px;padding:0 22px;border-radius:99px;font-weight:600;font-size:15px;text-decoration:none;border:1px solid var(--line);transition:transform .25s,background .25s}
-.btn.p{background:var(--ink);color:#141a33;border-color:var(--ink)}
+.btn.p{background:var(--ink);color:var(--on);border-color:var(--ink)}
 .btn:hover{transform:translateY(-2px)}.btn.g:hover{background:#ffffff0d}
 .btn:focus-visible{outline:2px solid var(--acc);outline-offset:3px}
 .big{font-size:clamp(46px,5vw,64px);font-weight:700;line-height:1;letter-spacing:-.03em;background:linear-gradient(120deg,var(--ink),var(--acc));-webkit-background-clip:text;background-clip:text;color:transparent}
@@ -119,7 +124,7 @@ html{scrollbar-width:thin;scrollbar-color:#a9b6ff66 #0a0d1c}
 .mini h3{font-size:26px;margin:6px 0}
 .mini p{margin:0;color:var(--mut);font-size:15px}
 .chips{display:flex;flex-wrap:wrap;gap:8px;margin-top:14px}
-.chips span{font-size:14px;padding:7px 14px;border-radius:99px;background:#ffffff0a;border:1px solid var(--line)}
+.chips span{font-size:14px;padding:7px 14px;border-radius:99px;background:var(--chip);border:1px solid var(--line)}
 .wide{grid-column:span 2}
 .tos h3{font-size:22px;margin:8px 0 6px}.tos p{margin:0;color:var(--mut);font-size:14px}
 .tos svg{width:54px;stroke:var(--rose);fill:none;stroke-width:1.5}
@@ -139,7 +144,7 @@ html{scrollbar-width:thin;scrollbar-color:#a9b6ff66 #0a0d1c}
         <span class="av"><i></i><span data-t="av">Disponible para proyectos</span></span>
         <h1>Jenry <em class="s">Mazariegos</em></h1>
         <p class="role" data-t="role">Desarrollador full‑stack. Construyo sistemas para logística, puerto y bodega, y productos web y móviles de punta a punta.</p>
-        <div class="cta"><a class="btn p" href="#contacto" data-t="c1">Trabajemos juntos</a><a class="btn g" href="#proyectos" data-t="c2">Ver sistemas</a></div>
+        <div class="cta"><a class="btn p" href="#contacto" data-t="c1">Trabajemos juntos</a><a class="btn g" href="#proyectos" data-t="c2">Ver sistemas</a><a class="btn g" id="cvb" href="cv/cv-es.pdf" download="CV-Jenry-Mazariegos-ES.pdf"><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="margin-inline-end:8px"><path d="M12 4v11M7 10l5 5 5-5M5 20h14"/></svg><span data-t="cv1">Descargar CV</span></a></div>
       </div>
     </article>
     <article class="tile stat"><span class="lbl" data-t="t1">Desarrollando desde</span><div class="big">2021</div><span class="lbl" data-t="t1b">Remoto · Guatemala</span></article>
@@ -217,14 +222,14 @@ html{scrollbar-width:thin;scrollbar-color:#a9b6ff66 #0a0d1c}
 .col .shot:hover{transform:translateZ(120px) rotate(0) scale(1.04);z-index:3}
 .col .shot:focus-visible,.zoom:focus-visible{outline:2px solid var(--acc);outline-offset:3px}
 .zoom{all:unset;display:block;cursor:zoom-in;width:100%}
-.cnt{position:absolute;right:2%;bottom:2%;font-size:13px;font-weight:700;color:#141a33;background:var(--ink);border-radius:99px;padding:4px 10px;transform:translateZ(100px);pointer-events:none}
+.cnt{position:absolute;right:2%;bottom:2%;font-size:13px;font-weight:700;color:var(--on);background:var(--ink);border-radius:99px;padding:4px 10px;transform:translateZ(100px);pointer-events:none}
 .real{display:inline-flex;align-items:center;gap:6px;font-size:12px;font-weight:600;color:#141a33;background:linear-gradient(90deg,var(--acc),var(--sky));padding:3px 10px;border-radius:99px;margin-inline-start:8px;vertical-align:middle}
 .lb{position:fixed;inset:0;z-index:50;background:#05071099;backdrop-filter:blur(14px);display:none;place-items:center;padding:20px}
 .lb.on{display:grid}
 .lb figure{margin:0;max-width:min(1400px,100%);display:grid;gap:12px}
 .lb img{width:100%;max-height:80vh;object-fit:contain;border-radius:12px;box-shadow:0 40px 80px #000}
 .lb figcaption{display:flex;justify-content:space-between;align-items:center;gap:12px;color:var(--mut);font-size:14px}
-.lb button{font:inherit;min-width:44px;min-height:44px;border-radius:99px;border:1px solid var(--line);background:#11152b;color:var(--ink);cursor:pointer;padding:0 14px}
+.lb button{font:inherit;min-width:44px;min-height:44px;border-radius:99px;border:1px solid var(--line);background:var(--sf2);color:var(--ink);cursor:pointer;padding:0 14px}
 .lb button:focus-visible{outline:2px solid var(--acc)}
 .ill{font-size:12px;color:var(--mut);margin-top:16px;text-align:center}
 @media(max-width:860px){.sc{grid-template-columns:1fr}.sc:nth-child(even) .vis{order:0}.vis{min-height:0}}
@@ -278,7 +283,7 @@ html{scrollbar-width:thin;scrollbar-color:#a9b6ff66 #0a0d1c}
 .cl b{font-weight:500;font-size:14px;color:var(--mut)}
 .cl span{font-size:17px;overflow-wrap:anywhere;text-align:end}
 .cl a:hover span,.cl a:focus-visible span{color:var(--acc)}.cl a:focus-visible{outline:none}
-footer{padding:26px max(5vw,16px);color:var(--mut);font-size:13px;border-top:1px solid #ffffff10}
+footer{padding:26px max(5vw,16px);color:var(--mut);font-size:13px;border-top:1px solid var(--line)}
 footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
 @media(max-width:760px){.ct .tile{grid-template-columns:1fr}}
 </style>
@@ -290,6 +295,7 @@ footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
       <div><b>WhatsApp</b><span>+502 0000 0000</span></div>
       <a href="https://www.linkedin.com/" rel="noopener"><b>LinkedIn</b><span>/in/tu-usuario</span></a>
       <a href="https://github.com/Jenry-MA" rel="noopener"><b>GitHub</b><span>@Jenry-MA</span></a>
+      <a id="cvl" href="cv/cv-es.html"><b>CV</b><span data-t="cv2">Ver, imprimir o descargar</span></a>
     </div>
   </div>
 </div></section>
@@ -300,7 +306,7 @@ footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
 {
 const esc=s=>String(s).replace(/[&<>"']/g,m=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[m]));
 const pick=(v,i)=>Array.isArray(v)?v[i]:v;
-const EN={d1:"Home",n1:"Projects",n2:"Services",n3:"Experience",n4:"Contact",ph:"Your photo here",av:"Available for projects",
+const EN={cv1:"Download CV",cv2:"View, print or download",d1:"Home",n1:"Projects",n2:"Services",n3:"Experience",n4:"Contact",ph:"Your photo here",av:"Available for projects",
  role:"Full‑stack developer. I build systems for logistics, ports and warehouses, plus web and mobile products end to end.",
  c1:"Let’s work together",c2:"See systems",t1:"Building since",t1b:"Remote · Guatemala",t2:"Systems delivered",t2b:"Across 4 industries",
  t3:"Time in Guatemala",t3b:"UTC−6 · I reply during business hours",t4:"My edge",t4b:"I work inside the logistics operation. I understand the problem before writing code.",
@@ -341,7 +347,7 @@ const P=[
 ];
 const T=[
  [["2026 — Hoy","2026 — Present"],"Logistik S.A.","Logistics Systems Developer",["Sistemas internos de bodega, puerto, combustible y aduana.","Internal warehouse, port, fuel and customs systems."]],
- [["2023 — Hoy","2023 — Present"],"Simple Sourcing","Development Team",["Plataforma de RRHH y gestión de equipos con IA.","AI‑powered HR and team management platform."]],
+ [["2023 — 2026","2023 — 2026"],"Simple Sourcing","Development Team",["Plataforma de RRHH y gestión de equipos con IA.","AI‑powered HR and team management platform."]],
  [["2022 — 2023","2022 — 2023"],["Hotel y restaurante","Hotel & restaurant"],"Freelance",["Sistema de gestión de la operación.","Operations management system."]],
  [["2021 — 2022","2021 — 2022"],"Rutt.io",["Desarrollador full‑stack","Full‑stack developer"],["Plataformas web y móviles de empleo y fletes.","Web and mobile platforms for jobs and freight."]],
  [["2021 — 2022","2021 — 2022"],["Control de bodegas","Warehouse control"],"Freelance",["Inventario y movimientos de bodega.","Warehouse inventory and movements."]]
@@ -370,6 +376,7 @@ addEventListener('keydown',e=>{if(!lb.classList.contains('on'))return;if(e.key==
 const setLang=l=>{
  const i=l==="en"?1:0,D=i?EN:ES;LI=i;
  document.documentElement.lang=l;
+ const cb=document.getElementById("cvb"),cl=document.getElementById("cvl");cb.href=`cv/cv-${l}.pdf`;cb.setAttribute("download",`CV-Jenry-Mazariegos-${l.toUpperCase()}.pdf`);cl.href=`cv/cv-${l}.html`;
  document.querySelectorAll('[data-t]').forEach(el=>{const v=D[el.dataset.t];if(v!=null){if(i)el.textContent=v;else el.innerHTML=v}});
  const tl7=document.querySelector('[data-t="t7b"]');if(i)tl7.insertAdjacentHTML('beforeend','<a href="https://www.instagram.com/tostegt/" rel="noopener">@tostegt</a>');
  document.querySelectorAll('[data-th]').forEach(el=>{const v=D[el.dataset.th];if(v!=null)el.innerHTML=v});
@@ -429,7 +436,7 @@ const onScroll=()=>{
  const f=p*(PAL.length-1),k=Math.min(PAL.length-2,Math.floor(f)),t=f-k;
  const cur=PAL[k].map((c,i)=>mix(c,PAL[k+1][i],t));
  blobs.forEach((b,i)=>b.style.setProperty('--c',`rgb(${cur[i%3].join(',')})`));
- COLS=[mix(cur[0],[255,255,255],.55),mix(cur[1],[255,255,255],.55),mix(cur[2],[255,255,255],.55),mix(cur[0],[255,255,255],.35),mix(cur[2],[255,255,255],.45)];
+ const L=document.documentElement.dataset.mode==='light',tg=L?[20,26,51]:[255,255,255],w=L?.15:.55;COLS=[mix(cur[0],tg,w),mix(cur[1],tg,w),mix(cur[2],tg,w),mix(cur[0],tg,w*.7),mix(cur[2],tg,w*.8)];
  if(still)frame();
  let a=0;secs.forEach((s,i)=>{if(s&&s.getBoundingClientRect().top<innerHeight*.45)a=i});
  dl.forEach((d,i)=>d.classList.toggle('on',i===a));
@@ -437,6 +444,8 @@ const onScroll=()=>{
 let st=false;addEventListener('scroll',()=>{if(!st){st=true;requestAnimationFrame(()=>{onScroll();st=false})}},{passive:true});
 onScroll();
 
+const tmb=document.getElementById('tm');
+tmb.addEventListener('click',()=>{const m=document.documentElement.dataset.mode==="light"?"dark":"light";document.documentElement.dataset.mode=m;try{localStorage.setItem("mode",m)}catch(e){}onScroll()});
 let start="es";
 try{start=localStorage.getItem('lang')||((navigator.language||"").startsWith("en")?"en":"es")}catch(e){}
 setLang(start);
